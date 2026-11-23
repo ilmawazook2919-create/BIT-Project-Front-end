@@ -24,8 +24,7 @@ import { PurchaseOrderItemComponent } from './purchase-order-item/purchase-order
 import { PurchaseOrderComponent } from './purchase-order/purchase-order.component';
 import { GoodsReceivedNoteComponent } from './component/goods-received-note/goods-received-note.component';
 import { GrnItemComponent } from './grn-item/grn-item.component';
-import { SalesOrderComponent } from './sales-order/sales-order.component';
-import { SalesOrderItemComponent } from './sales-order-item/sales-order-item.component';
+import { NgSelectModule } from '@ng-select/ng-select';
 
 
 
@@ -47,8 +46,6 @@ import { SalesOrderItemComponent } from './sales-order-item/sales-order-item.com
     PurchaseOrderComponent,
     GoodsReceivedNoteComponent,
     GrnItemComponent,
-    SalesOrderComponent,
-    SalesOrderItemComponent
   ],
   imports: [
     BrowserModule,
@@ -56,6 +53,7 @@ import { SalesOrderItemComponent } from './sales-order-item/sales-order-item.com
     HttpClientModule,
     FormsModule,
     NgbModule,
+    NgSelectModule,
     RouterModule,
     ReactiveFormsModule
   ],
